@@ -1,0 +1,4 @@
+.venv
+backend/__pycache__
+data/uploads
+backend/vision/__pycache__

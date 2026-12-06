@@ -1,0 +1,21 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="800" height="400"
+     viewBox="0 0 800 400">
+
+  <rect width="800" height="400" fill="#0047A9"/>
+
+  <text
+    x="400"
+    y="220"
+    text-anchor="middle"
+    dominant-baseline="middle"
+    fill="#F9F6EE"
+    font-family="Poppins, sans-serif"
+    font-size="156"
+    font-weight="800"
+    letter-spacing="-7">
+    nimo.
+  </text>
+
+</svg>
