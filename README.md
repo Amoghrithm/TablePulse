@@ -7,7 +7,7 @@ Real-time restaurant table occupancy, seated-guest vs. standing-staff classifica
 - **AI Auto-Calibration + Browser Polygon Editor:** Automatically discovers dining tables and estimates seat capacity from chairs, or draw/edit custom table zones directly on the video frame in your browser.
 - **3-State Table Lifecycle:** `AVAILABLE` → `OCCUPIED` → `NEEDS_BUSSING` (when dishes/drinks remain after guests vacate) → `AVAILABLE`.
 - **Pose-Filtered Staff Exclusion & Anti-Flicker Locking:** Uses shoulder–hip–knee pose ratios to ignore standing waiters and asymmetric time-window buffering so headcounts never flicker.
-- **Analytics, Heatmap & CSV Export:** Live WebSocket telemetry, spatial guest heatmap, completed visit history, Chart.js trends, and one-click CSV export.
+- **Analytics, Heatmap & CSV Export:** Live WebSocket telemetry, completed visit history, Chart.js trends, and one-click CSV export.
 
 ## Quick Start
 ```bash
